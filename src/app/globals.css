@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f6f8fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f8fafb;
+  --bg-muted: #eceff3;
+  --bg-elevated: #ffffff;
+  --border-default: #dfe1e7;
+  --border-subtle: #eceff3;
+  --text-primary: #0d0d12;
+  --text-heading: #000000;
+  --text-secondary: #6f6f6f;
+  --text-muted: #818898;
+  --primary-200: #424242;
+  --primary-300: #131313;
+  --primary-solid: #131313;
+  --primary-10: rgba(19, 19, 19, 0.08);
+  --primary-text-on: #ffffff;
+  --success: #40c4aa;
+  --success-text: #267666;
+  --success-10: rgba(64, 196, 170, 0.12);
+  --warning: #ffbe4c;
+  --warning-text: #a77b2e;
+  --warning-10: rgba(255, 190, 76, 0.14);
+  --error: #df1c41;
+  --error-text: #b21634;
+  --error-10: rgba(223, 28, 65, 0.12);
+  --failed-arc: #808081;
+  --dot-grid-color: #dfe1e7;
+  --shadow-body: 0px 1px 2px 0px rgba(145, 145, 145, 0.1), 0px 3px 3px 0px rgba(145, 145, 145, 0.09);
+  --shadow-icon: 0px 1px 2px 0px rgba(16, 24, 40, 0.06), 0px 1px 3px 0px rgba(16, 24, 40, 0.1);
+  --shadow-btn: 0px 0px 1px 0px rgba(0, 0, 0, 0.1), 0px 2px 4px 0px rgba(0, 0, 0, 0.2), inset 4px 4px 8px 0px rgba(255, 255, 255, 0.4);
+  --shadow-depth-outer: 0px 5px 1.5px -4px rgba(8, 8, 8, 0.09), 0px 6px 4px -4px rgba(8, 8, 8, 0.05), 0px 6px 13px 0px rgba(8, 8, 8, 0.03), 0px 24px 24px -16px rgba(8, 8, 8, 0.04);
+  --shadow-depth-inner: inset 0px 4.5px 1.5px -4px rgba(24, 24, 24, 0.07), inset 0px 6px 4px -4px rgba(24, 24, 24, 0.05), inset 0px 6px 13px 0px rgba(24, 24, 24, 0.03), inset 0px -1px 0px 0px rgba(255, 255, 255, 0.8);
+}
+
+.dark {
+  --bg-canvas: #0d0d12;
+  --bg-surface: #050507;
+  --bg-subtle: #14151d;
+  --bg-muted: #1a1b25;
+  --bg-elevated: #14151d;
+  --border-default: #272835;
+  --border-subtle: #20212d;
+  --text-primary: #ffffff;
+  --text-heading: #ffffff;
+  --text-secondary: #979797;
+  --text-muted: #818898;
+  --primary-200: #ffffff;
+  --primary-300: #d8d9e0;
+  --primary-solid: #dadada;
+  --primary-10: rgba(218, 218, 218, 0.1);
+  --primary-text-on: #0d0d12;
+  --success: #40c4aa;
+  --success-text: #40c4aa;
+  --success-10: rgba(64, 196, 170, 0.14);
+  --warning: #ffbe4c;
+  --warning-text: #ffbe4c;
+  --warning-10: rgba(255, 190, 76, 0.14);
+  --error: #df1c41;
+  --error-text: #ff5c7a;
+  --error-10: rgba(223, 28, 65, 0.16);
+  --failed-arc: #808081;
+  --dot-grid-color: #272835;
+  --shadow-body: 0px 1px 2px 0px rgba(0, 0, 0, 0.4), 0px 4px 12px 0px rgba(0, 0, 0, 0.35);
+  --shadow-icon: 0px 1px 2px 0px rgba(0, 0, 0, 0.4);
+  --shadow-btn: 0px 0px 1px 0px rgba(255, 255, 255, 0.15), 0px 2px 6px 0px rgba(0, 0, 0, 0.4), inset 0px 1px 2px 0px rgba(255, 255, 255, 0.6);
+  --shadow-depth-outer: 0px 8px 24px -8px rgba(0, 0, 0, 0.65);
+  --shadow-depth-inner: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Primary glossy pill button matching Figma exactly */
+.opero-btn-primary {
+  background: linear-gradient(180deg, var(--primary-200) 0%, var(--primary-300) 100%);
+  color: var(--primary-text-on);
+  border: 1px solid var(--primary-300);
+  box-shadow: var(--shadow-btn);
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), filter 0.16s ease, box-shadow 0.16s ease;
+}
+
+.opero-btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.opero-btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Dark-gradient AI pill in both light & dark modes */
+.opero-btn-ai-dark {
+  background: linear-gradient(180deg, #424242 0%, #131313 100%);
+  color: #ffffff;
+  border: 1px solid #2b2b30;
+  box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.2), 0px 2px 6px 0px rgba(0, 0, 0, 0.3), inset 2px 2px 6px 0px rgba(255, 255, 255, 0.28);
+}
+
+/* Secondary outline button */
+.opero-btn-secondary {
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-default);
+  box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.opero-btn-secondary:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.opero-btn-secondary:active {
+  transform: scale(0.98);
+}
+
+/* Dot grid canvas for Workflow Builder */
+.opero-dot-grid {
+  background-image: radial-gradient(circle, var(--dot-grid-color) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
