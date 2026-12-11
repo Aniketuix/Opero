@@ -3,9 +3,9 @@ import "./globals.css";
 import { OperoProvider } from "@/context/OperoContext";
 
 export const metadata: Metadata = {
-  title: "Opero — Flowaxon Automation Workflow Dashboard",
+  title: "Opero — Automation Workflow Dashboard",
   description:
-    "Interactive automation workflow orchestration platform, visual builder, and AI assistant built from the Flowaxon Figma UI Kit.",
+    "Interactive automation workflow orchestration platform, visual builder, and AI assistant.",
 };
 
 export default function RootLayout({

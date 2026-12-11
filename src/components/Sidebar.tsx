@@ -304,7 +304,7 @@ export function Sidebar() {
                   {currentPlan === "Enterprise" ? "Enterprise Plan" : "Upgrade Pro Plan"}
                 </p>
                 <p className="text-[12px] xl:text-[13px] leading-[1.45] text-[var(--text-secondary)]">
-                  Unlock all features on Flowaxon
+                  Unlock all features on Opero
                 </p>
               </div>
               <button

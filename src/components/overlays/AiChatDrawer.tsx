@@ -123,12 +123,12 @@ export function AiChatDrawer() {
             {/* Header */}
             <div className="flex items-center justify-between">
               <h2 className="text-[20px] font-medium tracking-[-0.4px] text-[var(--text-heading)]">
-                Flowaxon AI
+                Opero AI
               </h2>
               <button
                 type="button"
                 onClick={() => setAiOpen(false)}
-                aria-label="Close Flowaxon AI"
+                aria-label="Close Opero AI"
                 className="flex h-8 w-8 items-center justify-center rounded-lg text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-heading)] transition-colors cursor-pointer"
               >
                 <X className="h-5 w-5" />
@@ -170,7 +170,7 @@ export function AiChatDrawer() {
                     <p className="mt-1 text-[16px] leading-[1.6] text-[var(--text-secondary)]">
                       Choose a prompt below or write your own
                       <br />
-                      to start chatting with Flowaxon AI
+                      to start chatting with Opero AI
                     </p>
                   </div>
                 </div>
@@ -210,7 +210,7 @@ export function AiChatDrawer() {
                       <span className="h-2 w-2 animate-bounce rounded-full bg-[var(--text-secondary)]" />
                       <span className="h-2 w-2 animate-bounce rounded-full bg-[var(--text-secondary)] [animation-delay:0.15s]" />
                       <span className="h-2 w-2 animate-bounce rounded-full bg-[var(--text-secondary)] [animation-delay:0.3s]" />
-                      <span className="ml-1">Flowaxon AI is thinking...</span>
+                      <span className="ml-1">Opero AI is thinking...</span>
                     </div>
                   )}
                 </div>

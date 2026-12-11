@@ -357,7 +357,7 @@ export function SettingsView() {
           {
             icon: <Moon className="h-5 w-5" />,
             title: "Dark Mode Theme",
-            desc: "Switch between Flowaxon crisp Light and obsidian Dark themes.",
+            desc: "Switch between Opero crisp Light and obsidian Dark themes.",
             checked: darkMode,
             onChange: toggleDarkMode,
           },

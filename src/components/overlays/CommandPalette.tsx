@@ -39,7 +39,7 @@ export function CommandPalette() {
       { id: "nav-dash", group: "Navigation", label: "Go to Dashboard", icon: <Home className="h-4 w-4" />, run: () => setActiveView("dashboard") },
       { id: "nav-auto", group: "Navigation", label: "Go to Automations", icon: <Route className="h-4 w-4" />, run: () => setActiveView("automations") },
       { id: "nav-build", group: "Quick Action", label: "Create New Workflow in Builder", icon: <Plus className="h-4 w-4" />, run: () => openBuilderWithTemplate("Zap") },
-      { id: "nav-ai", group: "Quick Action", label: "Open Flowaxon AI Assistant", icon: <Sparkles className="h-4 w-4" />, run: () => setAiOpen(true) },
+      { id: "nav-ai", group: "Quick Action", label: "Open Opero AI Assistant", icon: <Sparkles className="h-4 w-4" />, run: () => setAiOpen(true) },
       { id: "nav-int", group: "Navigation", label: "Go to Integrations", icon: <Box className="h-4 w-4" />, run: () => setActiveView("integrations") },
       { id: "nav-log", group: "Navigation", label: "Go to Log Activity", icon: <Activity className="h-4 w-4" />, run: () => setActiveView("logs") },
       { id: "nav-team", group: "Navigation", label: "Go to Team Access", icon: <UserCircle className="h-4 w-4" />, run: () => setActiveView("team") },
